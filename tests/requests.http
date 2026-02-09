@@ -1,0 +1,43 @@
+# Cole usando REST Client ou Insomnia
+
+### Registrar
+POST http://localhost/api.php/auth/register
+Content-Type: application/json
+
+{
+  "full_name": "Teste User",
+  "email": "teste@example.com",
+  "password": "password123"
+}
+
+### Login
+POST http://localhost/api.php/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@example.com",
+  "password": "password123"
+}
+
+### Listar posts
+GET http://localhost/api.php/posts
+
+### Criar post conhecimento
+POST http://localhost/api.php/posts
+Content-Type: application/json
+
+{
+  "post_type": "knowledge",
+  "title": "Nova dica",
+  "description": "Descrição da dica",
+  "category": "Produtividade"
+}
+
+### Like/unlike
+POST http://localhost/api.php/posts/1/like
+
+### Comentário
+POST http://localhost/api.php/posts/1/comments
+Content-Type: application/json
+
+{ "content": "Comentário de teste" }
